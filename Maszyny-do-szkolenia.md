@@ -21,4 +21,6 @@ klucz licencyjny - c:\programfiles\esri\license..\sysgen
 ad\adadmin
 gis12345
 
+autoryzacja - podczas instalacji serwera zaautoryzowano i portal więc anulowanie.
+Trzeba dodać stronę do wyjątków (2 razy)
 
