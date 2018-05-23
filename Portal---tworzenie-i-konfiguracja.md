@@ -13,3 +13,5 @@ Możemy ustawiać, które portale są ważniejsze (jeśli będzie konflikt danyc
 * ArcGIS Enterprise Builder - instalacja pojedyncza ale ograniczona wydajność + domyślne nazwy, nie mamy wpływu na dane konfiguracyjne (nazwa portalu, usera, etc), instalacja tylko na IIS.
 * Chef * - automatyzacja instalacji na wielu maszynach. Potrzebujemy plik konfiguracyjny w którym podajemy ścieżki instalacyjne, nazwy, hasła etc a potem uruchamiamy.
 
+**SITE**
+Instancja, nasz byt sieciowy do którego user się łączy. Każdy AGS ma swój SITE lub wszystkie AGSy mogą mieć jeden wspólny. 
