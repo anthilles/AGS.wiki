@@ -18,8 +18,10 @@ service -> capabilities -> adres REST
 klucz licencyjny - c:\programfiles\esri\license..\sysgen
 
 **instalacja portal**
-ad\adadmin
-gis12345
+Minimum 10GB na instalacje
+
+login portal: ad\adadmin
+pass portal: gis12345
 
 autoryzacja - podczas instalacji serwera zaautoryzowano i portal więc anulowanie.
 Trzeba dodać stronę do wyjątków (2 razy)
