@@ -16,7 +16,7 @@ Możemy ustawiać, które portale są ważniejsze (jeśli będzie konflikt danyc
 **SITE**
 Instancja, nasz byt sieciowy do którego user się łączy. Każdy AGS ma swój SITE lub wszystkie AGSy mogą mieć jeden wspólny. 
 
-** SLL **
+**SLL**
 
 * 6080 i 6443 AGS po tych portach komunikuje się do IIS WebAdaptora
 * 443 i 80 po tych portach WebAdaptor łączy się z netem
