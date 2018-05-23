@@ -20,9 +20,12 @@ klucz licencyjny - c:\programfiles\esri\license..\sysgen
 **instalacja portal**
 Minimum 10GB na instalacje
 
-login portal: ad\adadmin
-pass portal: gis12345
+* login portal: ad\adadmin
+* pass portal: gis12345
 
 autoryzacja - podczas instalacji serwera zaautoryzowano i portal więc anulowanie.
 Trzeba dodać stronę do wyjątków (2 razy)
 
+**narzędzia do wdrożeń**
+* Chef
+* ArcGIS Enterprise Builder
